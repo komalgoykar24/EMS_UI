@@ -1,0 +1,541 @@
+/* ==========================
+   GOOGLE FONT
+========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#edf3ff;
+}
+
+/* ==========================
+      WRAPPER
+========================== */
+
+.login-wrapper{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:30px;
+
+    background:#edf3ff;
+}
+
+/* ==========================
+      MAIN CONTAINER
+========================== */
+
+.login-container{
+
+    width:92%;
+    max-width:1500px;
+    height:90vh;
+
+    background:#fff;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    display:flex;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.08);
+
+}
+
+/* ==========================
+      LEFT SIDE
+========================== */
+
+.left-side{
+
+    width:65%;
+    height:100%;
+
+    overflow:hidden;
+
+}
+
+.bg-image{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+}
+
+/* ==========================
+      RIGHT SIDE
+========================== */
+
+.right-side{
+
+    width:35%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:50px;
+
+    background:#fff;
+
+}
+
+/* ==========================
+      LOGIN CARD
+========================== */
+
+.login-card{
+
+    width:100%;
+    max-width:430px;
+
+}
+
+/* ==========================
+      BRAND
+========================== */
+
+.brand{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin-bottom:25px;
+}
+.logo{
+
+    width:80px;
+    height:80px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    flex-shrink:0;
+
+}
+
+.logo img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:contain;
+  transform:scale(3.4);
+}
+
+.brand-text h2{
+
+    font-size:20px;
+    font-weight:600;
+    color:#1f2937;
+
+    margin-bottom:4px;
+
+}
+
+.brand-text span{
+
+    color:#6b7280;
+    font-size:14px;
+
+}
+/* ==========================
+      HEADING
+========================== */
+
+.heading{
+
+    margin:45px 0 35px;
+
+}
+
+.heading h1{
+
+    font-size:50px;
+
+    font-weight:600;
+
+    color:#1f2937;
+
+    line-height:1.2;
+
+}
+
+.heading p{
+
+    margin-top:12px;
+
+    font-size:17px;
+
+    color:#6b7280;
+
+}
+
+/* ==========================
+      INPUTS
+========================== */
+
+.input-box{
+
+    margin-bottom:22px;
+
+}
+
+.input-box label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    color:#374151;
+
+    font-weight:600;
+
+}
+
+.input-field{
+
+    display:flex;
+
+    align-items:center;
+
+    height:58px;
+
+    border:1px solid #d7dbe8;
+
+    border-radius:15px;
+
+    padding:0 18px;
+
+    background:#fff;
+
+    transition:.3s;
+
+}
+
+.input-field:focus-within{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 0 4px rgba(37,99,235,.10);
+
+}
+
+.input-field i{
+
+    color:#6b7280;
+
+    font-size:18px;
+
+}
+
+.input-field input{
+
+    flex:1;
+
+    border:none;
+
+    outline:none;
+
+    padding:0 15px;
+
+    background:transparent;
+
+    font-size:15px;
+
+}
+
+.eye{
+
+    cursor:pointer;
+
+}
+
+/* ==========================
+      OPTIONS
+========================== */
+
+.options{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin:25px 0;
+
+    font-size:14px;
+
+}
+
+.options label{
+
+    display:flex;
+
+    gap:8px;
+
+    align-items:center;
+
+    color:#4b5563;
+
+}
+
+.options a{
+
+    text-decoration:none;
+
+    color:#2563eb;
+
+    font-weight:600;
+
+}
+
+.options a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* ==========================
+      BUTTON
+========================== */
+
+button{
+
+    width:100%;
+
+    height:58px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#2563eb;
+
+    color:#fff;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* ==========================
+      FOOTER
+========================== */
+
+.footer{
+
+    margin-top:35px;
+
+    text-align:center;
+
+    font-size:13px;
+
+    color:#9ca3af;
+
+}
+
+/* ==========================
+      RESPONSIVE
+========================== */
+
+@media(max-width:1200px){
+
+.left-side{
+
+    width:60%;
+
+}
+
+.right-side{
+
+    width:40%;
+
+}
+
+.heading h1{
+
+    font-size:42px;
+
+}
+
+}
+
+@media(max-width:992px){
+
+.login-container{
+
+    flex-direction:column;
+
+    height:auto;
+
+}
+
+.left-side{
+
+    display:none;
+
+}
+
+.right-side{
+
+    width:100%;
+
+    padding:40px;
+
+}
+
+
+   .login-card{
+
+    width:100%;
+    max-width:430px;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:flex-start;
+
+    height:auto;
+
+}
+
+
+
+.heading{
+
+    margin-top:35px;
+
+}
+
+.heading h1{
+
+    font-size:38px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.login-wrapper{
+
+    padding:15px;
+
+}
+
+.login-container{
+
+    border-radius:20px;
+
+}
+
+.right-side{
+
+    padding:25px;
+
+}
+
+.logo{
+
+    width:60px;
+    height:60px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:transparent;
+
+    box-shadow:none;
+
+    border:none;
+
+}
+
+.logo img{
+
+    width:60px;
+    height:60px;
+
+    object-fit:contain;
+
+}
+
+.brand h2{
+
+    font-size:17px;
+
+}
+
+.heading h1{
+
+    font-size:32px;
+
+}
+
+.heading p{
+
+    font-size:15px;
+
+}
+
+.input-field{
+
+    height:54px;
+
+}
+
+button{
+
+    height:54px;
+
+    font-size:17px;
+
+}
+
+.options{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:12px;
+
+}
+}
+.error{
+    color:#dc2626;
+    font-size:13px;
+    margin-top:6px;
+}

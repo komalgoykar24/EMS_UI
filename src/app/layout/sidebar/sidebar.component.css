@@ -1,0 +1,270 @@
+/* ===================================================
+   SIDEBAR CONTAINER
+=================================================== */
+.sidebar {
+  width: 255px;
+  height: 100vh;
+
+  background: linear-gradient(180deg, #131224 0%, #171630 50%, #111021 100%);
+  color: #ffffff;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 18px 14px;
+  box-sizing: border-box;
+
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 1000;
+
+  box-shadow: 4px 0 24px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), width 0.3s ease;
+}
+
+/* Sidebar Hide State (Angular Host Binding) */
+:host(.sidebar-hidden) .sidebar {
+  transform: translateX(-100%);
+}
+
+/* ===================================================
+   LOGO SECTION
+=================================================== */
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 10px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  flex-shrink: 0;
+  background: transparent !important;
+}
+
+/* PEOPLE LOGO - NO BOX */
+.logo-icon-box {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+
+  color: #ffffff;
+  font-size: 32px;
+  flex-shrink: 0;
+}
+
+/* TEXT */
+.logo-text-group {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.logo-title {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+  line-height: 1.1;
+}
+
+.logo-subtitle {
+  font-size: 10px;
+  font-weight: 500;
+  color: #b0b0c5;
+  white-space: nowrap;
+  letter-spacing: 0.1px;
+  margin-top: 0px;
+}
+/* ===================================================
+   SCROLLABLE MENU AREA
+=================================================== */
+.sidebar-scroll {
+   flex: none;
+  overflow: visible;
+  overflow-x: hidden;
+  overflow-y: visible;
+  padding-top: 16px;
+}
+
+/* .sidebar-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background: #2a2947;
+  border-radius: 10px;
+} */
+
+/* ===================================================
+   MENU SECTIONS & TITLES
+=================================================== */
+.menu-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-title {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.3px;
+  color: #6e6e8a;
+  text-transform: uppercase;
+  padding-left: 12px;
+  margin: 0 0 8px;
+}
+
+.menu-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.06);
+  margin: 14px 6px 14px;
+}
+
+/* ===================================================
+   MENU ITEMS & ACTIVE STATE
+=================================================== */
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  width: 100%;
+  padding: 10px 14px;
+  margin-bottom: 3px;
+
+  border-radius: 10px;
+  color: #9d9db8;
+  text-decoration: none;
+
+  font-size: 13.5px;
+  font-weight: 500;
+
+  transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+  box-sizing: border-box;
+}
+
+.nav-icon {
+  width: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.nav-label {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.menu-item:hover {
+  background: rgba(124, 92, 255, 0.12);
+  color: #ffffff;
+  transform: translateX(3px);
+}
+
+.menu-item.active {
+  background: linear-gradient(135deg, #7c5cff 0%, #6342e8 100%);
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 4px 14px rgba(124, 92, 255, 0.35);
+  transform: none;
+}
+
+.menu-item.active .nav-icon {
+  color: #ffffff;
+}
+
+/* ===================================================
+   BOTTOM MENU SECTION
+=================================================== */
+.bottom-menu {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.logout-btn {
+  width: 100%;
+  border: none;
+  background: transparent;
+
+  color: #9d9db8;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+
+  font-size: 13.5px;
+  font-weight: 500;
+  text-align: left;
+
+  transition: all 0.22s ease;
+  box-sizing: border-box;
+}
+
+.logout-btn:hover {
+  background: rgba(255, 80, 80, 0.12);
+  color: #ff6b6b;
+}
+
+.logout-btn .nav-icon {
+  font-size: 16px;
+}
+
+/* ===================================================
+   RESPONSIVE / MOBILE (<= 768px)
+=================================================== */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 70px;
+    padding: 16px 8px;
+  }
+
+  .logo-section {
+    justify-content: center;
+    padding: 8px 0 16px;
+  }
+
+  .logo-text-group,
+  .menu-title,
+  .nav-label {
+    display: none;
+  }
+
+  .menu-item,
+  .logout-btn {
+    justify-content: center;
+    padding: 12px 0;
+    margin-bottom: 6px;
+  }
+
+  .menu-item:hover {
+    transform: none;
+  }
+
+  .nav-icon {
+    font-size: 18px;
+  }
+
+  :host(.sidebar-hidden) .sidebar {
+    transform: translateX(-100%);
+  }
+}

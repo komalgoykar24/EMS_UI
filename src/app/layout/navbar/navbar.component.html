@@ -1,0 +1,69 @@
+<header class="header">
+
+  <!-- Left Side -->
+  <div class="header-left">
+
+    <!-- Menu Toggle -->
+    <button
+      class="menu-toggle"
+      type="button"
+      (click)="toggleSidebar.emit()">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <!-- Search -->
+    <div class="search-box">
+      <span class="search-icon">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </span>
+
+      <input
+        type="text"
+        placeholder="Search anything..."
+      />
+    </div>
+
+  </div>
+
+  <!-- Right Side -->
+  <div class="header-right">
+
+    <!-- Notification -->
+    <button class="notification-btn" type="button">
+      <span class="notification-icon">
+        <i class="fa-regular fa-bell"></i>
+      </span>
+
+      <span class="notification-badge">3</span>
+    </button>
+
+    <!-- Messages -->
+    <button class="message-btn" type="button">
+      <span class="message-icon">
+        <i class="fa-regular fa-envelope"></i>
+      </span>
+
+      <span class="message-badge">2</span>
+    </button>
+
+    <!-- Profile -->
+    <div class="profile">
+
+      <div class="profile-avatar">
+        KG
+      </div>
+
+      <div class="profile-info">
+        <span class="profile-name">Komal Goykar</span>
+        <span class="profile-role">Employee</span>
+      </div>
+
+      <span class="profile-arrow">
+        <i class="fa-solid fa-chevron-down"></i>
+      </span>
+
+    </div>
+
+  </div>
+
+</header>

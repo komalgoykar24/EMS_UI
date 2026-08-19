@@ -1,0 +1,109 @@
+<aside class="sidebar">
+
+  <!-- Logo Section -->
+  <div class="logo-section">
+    <div class="logo-icon-box">
+      <i class="bi bi-people-fill"></i>
+    </div>
+    <div class="logo-text-group">
+      <span class="logo-title">EMS</span>
+      <span class="logo-subtitle">Employee Management System</span>
+    </div>
+  </div>
+
+  <!-- Scrollable Menu Container -->
+  <div class="sidebar-scroll">
+
+    <!-- Main Section -->
+    <div class="menu-section">
+      <p class="menu-title">MAIN</p>
+
+      <a routerLink="employee/dashboard"
+        
+         class="menu-item">
+        <span class="nav-icon"><i class="bi bi-grid-fill"></i></span>
+        <span class="nav-label">Dashboard</span>
+      </a>
+
+      <a routerLink="/employee/profile"
+         routerLinkActive="active"
+         class="menu-item">
+        <span class="nav-icon"><i class="bi bi-person-fill"></i></span>
+        <span class="nav-label">My Profile</span>
+      </a>
+
+      <a routerLink="/employee/attendance"
+         routerLinkActive="active"
+         class="menu-item">
+        <span class="nav-icon"><i class="bi bi-calendar-check-fill"></i></span>
+        <span class="nav-label">Attendance</span>
+      </a>
+
+      <a routerLink="/employee/leave"
+         routerLinkActive="active"
+         class="menu-item">
+        <span class="nav-icon"><i class="bi bi-calendar2-minus-fill"></i></span>
+        <span class="nav-label">Leave</span>
+      </a>
+    </div>
+
+    <div class="menu-divider"></div>
+
+    <!-- Management Section -->
+    <div class="menu-section">
+      <p class="menu-title">MANAGEMENT</p>
+
+      <a routerLink="/employee/payslip"
+         routerLinkActive="active"
+         class="menu-item">
+        <span class="nav-icon"><i class="bi bi-receipt"></i></span>
+        <span class="nav-label">Payslip</span>
+      </a>
+
+      <a routerLink="/employee/documents"
+         routerLinkActive="active"
+         class="menu-item">
+        <span class="nav-icon"><i class="bi bi-folder-fill"></i></span>
+        <span class="nav-label">Documents</span>
+      </a>
+
+      <a routerLink="/employee/announcements"
+         routerLinkActive="active"
+         class="menu-item">
+        <span class="nav-icon"><i class="bi bi-megaphone-fill"></i></span>
+        <span class="nav-label">Announcements</span>
+      </a>
+
+      <a routerLink="/employee/team"
+         routerLinkActive="active"
+         class="menu-item">
+        <span class="nav-icon"><i class="bi bi-people-fill"></i></span>
+        <span class="nav-label">My Team</span>
+      </a>
+    </div>
+
+  </div>
+
+  <!-- Bottom Menu Section -->
+  <div class="bottom-menu">
+    <a routerLink="/employee/settings"
+       routerLinkActive="active"
+       class="menu-item">
+      <span class="nav-icon"><i class="bi bi-gear-fill"></i></span>
+      <span class="nav-label">Settings</span>
+    </a>
+
+    <!-- <a routerLink="/employee/help"
+       routerLinkActive="active"
+       class="menu-item">
+      <span class="nav-icon"><i class="bi bi-question-circle-fill"></i></span>
+      <span class="nav-label">Help & Support</span>
+    </a> -->
+
+    <button class="logout-btn" type="button">
+      <span class="nav-icon"><i class="bi bi-box-arrow-right"></i></span>
+      <span class="nav-label">Logout</span>
+    </button>
+  </div>
+
+</aside>

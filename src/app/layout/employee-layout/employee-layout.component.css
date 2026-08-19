@@ -1,0 +1,88 @@
+/* ===================================================
+   EMPLOYEE LAYOUT
+=================================================== */
+
+.employee-layout {
+  width: 100%;
+  min-height: 100vh;
+
+  background: #f7f8fc;
+}
+
+
+/* ===================================================
+   MAIN AREA
+=================================================== */
+
+.main-area {
+  min-height: 100vh;
+
+  margin-left: 250px;
+
+  transition: margin-left 0.3s ease;
+}
+
+
+/* ===================================================
+   PAGE CONTENT
+=================================================== */
+
+.page-content {
+  min-height: 100vh;
+
+  padding-top: 70px;
+
+  box-sizing: border-box;
+}
+
+
+/* ===================================================
+   SIDEBAR HIDDEN
+=================================================== */
+
+.employee-layout:has(app-sidebar.sidebar-hidden) .main-area {
+  margin-left: 0;
+}
+
+
+/* ===================================================
+   SIDEBAR HIDDEN - PAGE CONTENT
+=================================================== */
+
+.employee-layout:has(app-sidebar.sidebar-hidden) .page-content {
+  width: 100%;
+}
+
+
+/* ===================================================
+   MOBILE
+=================================================== */
+
+@media (max-width: 768px) {
+
+  .main-area {
+    margin-left: 70px;
+  }
+
+  .employee-layout:has(app-sidebar.sidebar-hidden) .main-area {
+    margin-left: 0;
+  }
+
+  .page-content {
+    padding-top: 64px;
+  }
+
+}
+
+
+/* ===================================================
+   SMALL MOBILE
+=================================================== */
+
+@media (max-width: 480px) {
+
+  .page-content {
+    padding-top: 64px;
+  }
+
+}

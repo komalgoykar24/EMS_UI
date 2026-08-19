@@ -1,0 +1,129 @@
+<div class="login-container">
+
+    <!-- Left Side -->
+    <div class="left-side">
+
+        <img
+            src="assets/image/Login_EMS.jpg"
+            class="bg-image"
+            alt="Login">
+
+    </div>
+
+    <!-- Right Side -->
+    <div class="right-side">
+
+        <div class="login-card">
+
+            <!-- Brand -->
+            <div class="brand">
+
+                <div class="logo">
+                    <img src="assets/image/Logo.png" alt="EMS Logo">
+                </div>
+
+            </div>
+
+            <!-- Form -->
+            <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+
+                <!-- Username -->
+                <div class="input-box">
+
+                    <label>Username</label>
+
+                    <div class="input-field">
+
+                        <i class="bi bi-person"></i>
+
+                        <input
+                            type="text"
+                            placeholder="Enter your username"
+                            formControlName="username">
+
+                    </div>
+
+                    <div
+                        class="error"
+                        *ngIf="loginForm.get('username')?.touched &&
+                               loginForm.get('username')?.invalid">
+
+                        <span
+                            *ngIf="loginForm.get('username')?.errors?.['required']">
+                            Username is required
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Password -->
+                <div class="input-box">
+
+                    <label>Password</label>
+
+                    <div class="input-field">
+
+                        <i class="bi bi-lock"></i>
+
+                        <input
+                            type="password"
+                            placeholder="Enter your password"
+                            formControlName="password">
+
+                        <i class="bi bi-eye eye"></i>
+
+                    </div>
+
+                    <div
+                        class="error"
+                        *ngIf="loginForm.get('password')?.touched &&
+                               loginForm.get('password')?.invalid">
+
+                        <span
+                            *ngIf="loginForm.get('password')?.errors?.['required']">
+                            Password is required
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Options -->
+                <div class="options">
+
+                    <label>
+
+                        <input type="checkbox">
+
+                        Remember me
+
+                    </label>
+
+                    <a href="javascript:void(0)">
+                        Forgot Password?
+                    </a>
+
+                </div>
+
+
+                <!-- Login -->
+                <button type="submit">
+                    Login
+                </button>
+
+            </form>
+
+
+            <!-- Footer -->
+            <div class="footer">
+                © 2026 EMS | All Rights Reserved
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

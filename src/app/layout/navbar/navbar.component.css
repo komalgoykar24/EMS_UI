@@ -1,0 +1,390 @@
+/* ===================================================
+   HEADER
+=================================================== */
+
+.header {
+  height: 70px;
+  width: calc(100% - 255px);
+  margin-left: 255px;
+
+  background: #ffffff;
+  border-bottom: 1px solid #e5e5ec;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 28px;
+
+  box-sizing: border-box;
+
+  position: fixed;
+  top: 0;
+  right: 0;
+
+  z-index: 100;
+
+  transition:
+    width 0.3s ease,
+    margin-left 0.3s ease;
+}
+
+
+/* ===================================================
+   LEFT SIDE
+=================================================== */
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+
+/* ===================================================
+   MENU TOGGLE
+=================================================== */
+
+.menu-toggle {
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  background: transparent;
+
+  color: #252540;
+
+  font-size: 21px;
+
+  cursor: pointer;
+
+  border-radius: 8px;
+
+  padding: 0;
+
+  flex-shrink: 0;
+
+  transition: all 0.2s ease;
+}
+
+.menu-toggle:hover {
+  background: #f5f3ff;
+  color: #7657ff;
+}
+
+
+/* ===================================================
+   SEARCH
+=================================================== */
+
+.search-box {
+  width: 325px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+
+  background: #f7f7fa;
+
+  border: 1px solid #eeeeF3;
+
+  border-radius: 8px;
+
+  padding: 0 12px;
+
+  box-sizing: border-box;
+}
+
+.search-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #8992aa;
+
+  font-size: 15px;
+
+  margin-right: 10px;
+}
+
+.search-box input {
+  width: 100%;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: #33334a;
+
+  font-size: 13px;
+}
+
+.search-box input::placeholder {
+  color: #8992aa;
+}
+
+
+/* ===================================================
+   RIGHT SIDE
+=================================================== */
+
+.header-right {
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+}
+
+
+/* ===================================================
+   NOTIFICATION
+=================================================== */
+
+.notification-btn,
+.message-btn {
+  position: relative;
+
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  background: transparent;
+
+  color: #20233a;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  padding: 0;
+
+  transition: all 0.2s ease;
+}
+
+.notification-btn:hover,
+.message-btn:hover {
+  background: #f5f3ff;
+}
+
+.notification-icon,
+.message-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 20px;
+}
+
+
+/* ===================================================
+   BADGES
+=================================================== */
+
+.notification-badge,
+.message-badge {
+  position: absolute;
+
+  top: 0;
+  right: 0;
+
+  width: 15px;
+  height: 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #ff3d4f;
+
+  color: #ffffff;
+
+  border-radius: 50%;
+
+  font-size: 8px;
+  font-weight: 600;
+}
+
+
+/* ===================================================
+   PROFILE
+=================================================== */
+
+.profile {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  cursor: pointer;
+
+  margin-left: 4px;
+}
+
+
+/* ===================================================
+   PROFILE AVATAR
+=================================================== */
+
+.profile-avatar {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #7657ff,
+    #9b7cff
+  );
+
+  color: #ffffff;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  flex-shrink: 0;
+}
+
+
+/* ===================================================
+   PROFILE TEXT
+=================================================== */
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+
+  gap: 2px;
+}
+
+.profile-name {
+  font-size: 13px;
+  font-weight: 600;
+
+  color: #252540;
+}
+
+.profile-role {
+  font-size: 11px;
+
+  color: #8992aa;
+}
+
+
+/* ===================================================
+   PROFILE ARROW
+=================================================== */
+
+.profile-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #59627a;
+
+  font-size: 10px;
+
+  margin-left: 10px;
+}
+
+
+/* ===================================================
+   SIDEBAR EXPANDED
+=================================================== */
+
+:host(.header-expanded) .header {
+  width: 100%;
+  margin-left: 0;
+}
+
+
+/* ===================================================
+   TABLET
+=================================================== */
+
+@media (max-width: 1100px) {
+
+  .search-box {
+    width: 260px;
+  }
+
+  .header-right {
+    gap: 10px;
+  }
+
+}
+
+
+/* ===================================================
+   MOBILE
+=================================================== */
+
+@media (max-width: 768px) {
+
+  .header {
+    width: calc(100% - 70px);
+    margin-left: 70px;
+
+    height: 64px;
+
+    padding: 0 16px;
+  }
+
+  .header-left {
+    gap: 12px;
+  }
+
+  .search-box {
+    width: 180px;
+    height: 38px;
+  }
+
+  .profile-info,
+  .profile-arrow {
+    display: none;
+  }
+
+  .header-right {
+    gap: 5px;
+  }
+
+}
+
+
+/* ===================================================
+   SMALL MOBILE
+=================================================== */
+
+@media (max-width: 480px) {
+
+  .header {
+    padding: 0 10px;
+  }
+
+  .search-box {
+    width: 140px;
+  }
+
+  .message-btn {
+    display: none;
+  }
+
+  .profile-avatar {
+    width: 34px;
+    height: 34px;
+  }
+
+}

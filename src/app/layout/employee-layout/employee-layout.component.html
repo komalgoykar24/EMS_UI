@@ -1,0 +1,20 @@
+<div class="employee-layout">
+
+  <app-sidebar
+    [class.sidebar-hidden]="sidebarHidden">
+  </app-sidebar>
+
+  <div class="main-area">
+
+    <app-navbar
+      [class.header-expanded]="sidebarHidden"
+      (toggleSidebar)="toggleSidebar()">
+    </app-navbar>
+
+    <main class="page-content">
+      <router-outlet></router-outlet>
+    </main>
+
+  </div>
+
+</div>

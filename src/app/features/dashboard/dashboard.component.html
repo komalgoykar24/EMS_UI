@@ -1,0 +1,369 @@
+<div class="dashboard">
+
+  <!-- Welcome -->
+  <section class="welcome-section">
+    <div>
+      <h1>Good Morning, Komal! 👋</h1>
+      <p>Here's what's happening with your work today.</p>
+    </div>
+  </section>
+
+  <!-- Summary Cards -->
+  <section class="summary-grid">
+
+    <div class="summary-card">
+      <div class="card-icon attendance-icon">
+        <i class="fa-solid fa-calendar-check"></i>
+      </div>
+      <div class="card-content">
+        <span>Attendance</span>
+        <strong>92%</strong>
+        <small>+4.5% this month</small>
+      </div>
+    </div>
+
+    <div class="summary-card">
+      <div class="card-icon leave-icon">
+        <i class="fa-solid fa-calendar-minus"></i>
+      </div>
+      <div class="card-content">
+        <span>Leave Balance</span>
+        <strong>8 Days</strong>
+        <small>Remaining this year</small>
+      </div>
+    </div>
+
+    <div class="summary-card">
+      <div class="card-icon working-icon">
+        <i class="fa-solid fa-clock"></i>
+      </div>
+      <div class="card-content">
+        <span>Working Days</span>
+        <strong>18</strong>
+        <small>Out of 22 days</small>
+      </div>
+    </div>
+
+    <div class="summary-card">
+      <div class="card-icon department-icon">
+        <i class="fa-solid fa-building"></i>
+      </div>
+      <div class="card-content">
+        <span>Department</span>
+        <strong>IT</strong>
+        <small>Software Development</small>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- Main Dashboard Grid -->
+  <section class="dashboard-grid">
+
+    <!-- Today's Attendance -->
+    <div class="dashboard-card attendance-card">
+
+      <div class="card-header">
+        <div>
+          <h2>Today's Attendance</h2>
+          <p>Wednesday, 19 August 2026</p>
+        </div>
+
+        <span class="status-badge present">
+          Present
+        </span>
+      </div>
+
+      <div class="attendance-details">
+
+        <div class="attendance-item">
+          <span class="detail-icon">
+            <i class="fa-solid fa-right-to-bracket"></i>
+          </span>
+
+          <div>
+            <small>Check In</small>
+            <strong>09:12 AM</strong>
+          </div>
+        </div>
+
+        <div class="attendance-item">
+          <span class="detail-icon">
+            <i class="fa-solid fa-right-from-bracket"></i>
+          </span>
+
+          <div>
+            <small>Check Out</small>
+            <strong>06:15 PM</strong>
+          </div>
+        </div>
+
+        <div class="attendance-item">
+          <span class="detail-icon">
+            <i class="fa-solid fa-hourglass-half"></i>
+          </span>
+
+          <div>
+            <small>Working Hours</small>
+            <strong>8h 42m</strong>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="checkout-btn">
+        Check Out
+      </button>
+
+    </div>
+
+
+    <!-- Attendance Overview -->
+    <div class="dashboard-card overview-card">
+
+      <div class="card-header">
+        <div>
+          <h2>Attendance Overview</h2>
+          <p>This week's attendance</p>
+        </div>
+
+        <button class="view-btn">
+          View Details
+        </button>
+      </div>
+
+      <div class="chart">
+
+        <div class="chart-column">
+          <span>95%</span>
+          <div class="bar" style="height: 95%;"></div>
+          <small>Mon</small>
+        </div>
+
+        <div class="chart-column">
+          <span>88%</span>
+          <div class="bar" style="height: 88%;"></div>
+          <small>Tue</small>
+        </div>
+
+        <div class="chart-column">
+          <span>100%</span>
+          <div class="bar" style="height: 100%;"></div>
+          <small>Wed</small>
+        </div>
+
+        <div class="chart-column">
+          <span>92%</span>
+          <div class="bar" style="height: 92%;"></div>
+          <small>Thu</small>
+        </div>
+
+        <div class="chart-column">
+          <span>96%</span>
+          <div class="bar" style="height: 96%;"></div>
+          <small>Fri</small>
+        </div>
+
+        <div class="chart-column">
+          <span>0%</span>
+          <div class="bar empty" style="height: 10%;"></div>
+          <small>Sat</small>
+        </div>
+
+        <div class="chart-column">
+          <span>0%</span>
+          <div class="bar empty" style="height: 10%;"></div>
+          <small>Sun</small>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- My Profile -->
+    <div class="dashboard-card profile-card">
+
+      <div class="card-header">
+        <div>
+          <h2>My Profile</h2>
+          <p>Employee information</p>
+        </div>
+      </div>
+
+      <div class="profile-main">
+
+        <div class="dashboard-avatar">
+          KG
+        </div>
+
+        <div>
+          <h3>Komal Goykar</h3>
+          <p>Software Developer</p>
+        </div>
+
+      </div>
+
+      <div class="profile-details">
+        <div>
+          <span>Employee ID</span>
+          <strong>EMP001</strong>
+        </div>
+
+        <div>
+          <span>Department</span>
+          <strong>IT</strong>
+        </div>
+
+        <div>
+          <span>Joined Date</span>
+          <strong>12 Jan 2025</strong>
+        </div>
+      </div>
+
+      <button class="outline-btn">
+        View Full Profile
+      </button>
+
+    </div>
+
+
+    <!-- Recent Leave Requests -->
+    <div class="dashboard-card leave-card">
+
+      <div class="card-header">
+        <div>
+          <h2>Recent Leave Requests</h2>
+          <p>Your latest leave applications</p>
+        </div>
+
+        <button class="view-btn">
+          View All
+        </button>
+      </div>
+
+      <div class="leave-list">
+
+        <div class="leave-row">
+          <div>
+            <strong>Casual Leave</strong>
+            <span>18 Aug - 19 Aug</span>
+          </div>
+
+          <span class="leave-status approved">
+            Approved
+          </span>
+        </div>
+
+        <div class="leave-row">
+          <div>
+            <strong>Sick Leave</strong>
+            <span>05 Aug - 05 Aug</span>
+          </div>
+
+          <span class="leave-status pending">
+            Pending
+          </span>
+        </div>
+
+        <div class="leave-row">
+          <div>
+            <strong>Earned Leave</strong>
+            <span>22 Jul - 24 Jul</span>
+          </div>
+
+          <span class="leave-status rejected">
+            Rejected
+          </span>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- Announcements -->
+    <div class="dashboard-card announcements-card">
+
+      <div class="card-header">
+        <div>
+          <h2>Announcements</h2>
+          <p>Latest company updates</p>
+        </div>
+
+        <button class="view-btn">
+          View All
+        </button>
+      </div>
+
+      <div class="announcement-list">
+
+        <div class="announcement-item">
+          <span class="announcement-icon">
+            <i class="fa-solid fa-bullhorn"></i>
+          </span>
+
+          <div>
+            <strong>Independence Day Holiday</strong>
+            <p>Office will remain closed on 15 August.</p>
+            <small>2 days ago</small>
+          </div>
+        </div>
+
+        <div class="announcement-item">
+          <span class="announcement-icon">
+            <i class="fa-solid fa-users"></i>
+          </span>
+
+          <div>
+            <strong>Team Meeting</strong>
+            <p>Monthly team meeting scheduled for Friday.</p>
+            <small>5 days ago</small>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- Quick Actions -->
+    <div class="dashboard-card quick-actions-card">
+
+      <div class="card-header">
+        <div>
+          <h2>Quick Actions</h2>
+          <p>Frequently used options</p>
+        </div>
+      </div>
+
+      <div class="quick-actions">
+
+        <button>
+          <i class="fa-solid fa-calendar-plus"></i>
+          <span>Apply Leave</span>
+        </button>
+
+        <button>
+          <i class="fa-solid fa-calendar-check"></i>
+          <span>Attendance</span>
+        </button>
+
+        <button>
+          <i class="fa-solid fa-file-invoice"></i>
+          <span>My Payslip</span>
+        </button>
+
+        <button>
+          <i class="fa-solid fa-folder-open"></i>
+          <span>Documents</span>
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</div>
