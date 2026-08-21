@@ -19,18 +19,17 @@ body{
       WRAPPER
 ========================== */
 
-.login-wrapper{
+.login-wrapper {
+    width: 100%;
+    min-height: 100vh;
 
-    width:100%;
-    height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 
-    display:flex;
-    justify-content:center;
-    align-items:center;
+    padding: 5vh 5vw;
 
-    padding:30px;
-
-    background:#edf3ff;
+    background: #edf3ff;
 }
 
 /* ==========================
@@ -39,9 +38,9 @@ body{
 
 .login-container{
 
-    width:92%;
-    max-width:1500px;
-    height:90vh;
+    width:90%;
+    max-width:1450px;
+    height:80vh;
 
     background:#fff;
 
@@ -54,7 +53,6 @@ body{
     box-shadow:0 20px 60px rgba(0,0,0,.08);
 
 }
-
 /* ==========================
       LEFT SIDE
 ========================== */
