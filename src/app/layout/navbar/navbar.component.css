@@ -388,3 +388,308 @@
   }
 
 }
+
+/* ===================================================
+   PROFILE WRAPPER
+=================================================== */
+
+.profile-wrapper {
+  position: relative;
+}
+
+
+/* ===================================================
+   PROFILE DROPDOWN
+=================================================== */
+
+.profile-dropdown {
+  position: absolute;
+
+  top: calc(100% + 10px);
+  right: -8px;
+
+  width: 290px;
+
+  background: #ffffff;
+
+  border: 1px solid #ececf3;
+
+  border-radius: 12px;
+
+  box-shadow:
+    0 12px 35px rgba(30, 35, 70, 0.14),
+    0 3px 10px rgba(30, 35, 70, 0.06);
+
+  overflow: hidden;
+
+  z-index: 1000;
+
+  animation: dropdownOpen 0.18s ease-out;
+}
+
+
+@keyframes dropdownOpen {
+
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+/* ===================================================
+   DROPDOWN USER HEADER
+=================================================== */
+
+.dropdown-user {
+
+  margin: 10px;
+
+  padding: 14px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #f5f1ff,
+    #faf9ff
+  );
+
+  border-radius: 10px;
+}
+
+
+/* ===================================================
+   DROPDOWN AVATAR
+=================================================== */
+
+.dropdown-avatar {
+
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #7657ff,
+    #9b7cff
+  );
+
+  color: #ffffff;
+
+  font-size: 16px;
+
+  font-weight: 600;
+}
+
+
+/* ===================================================
+   DROPDOWN USER INFO
+=================================================== */
+
+.dropdown-user-info {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 2px;
+}
+
+
+.dropdown-name {
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  color: #18213d;
+}
+
+
+.dropdown-role {
+
+  font-size: 12px;
+
+  color: #6f7890;
+}
+
+
+.dropdown-id {
+
+  font-size: 11px;
+
+  color: #8c94a8;
+
+  margin-top: 2px;
+}
+
+
+/* ===================================================
+   DROPDOWN ITEMS
+=================================================== */
+
+.dropdown-items {
+
+  padding: 4px 0 8px;
+}
+
+
+.dropdown-item {
+
+  width: 100%;
+
+  height: 48px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 13px;
+
+  padding: 0 18px;
+
+  border: none;
+
+  background: transparent;
+
+  cursor: pointer;
+
+  color: #35405c;
+
+  font-family: inherit;
+
+  font-size: 13px;
+
+  text-align: left;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+
+.dropdown-item:hover {
+
+  background: #f7f5ff;
+
+}
+
+
+/* ===================================================
+   DROPDOWN ICON
+=================================================== */
+
+.dropdown-icon {
+
+  width: 20px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  color: #52617c;
+
+  font-size: 15px;
+}
+
+
+/* ===================================================
+   DROPDOWN LABEL
+=================================================== */
+
+.dropdown-label {
+
+  flex: 1;
+
+  font-weight: 500;
+}
+
+
+/* ===================================================
+   RIGHT ARROW
+=================================================== */
+
+.dropdown-arrow {
+
+  color: #68728b;
+
+  font-size: 10px;
+}
+
+
+/* ===================================================
+   DIVIDER
+=================================================== */
+
+.dropdown-divider {
+
+  height: 1px;
+
+  background: #eeeeF3;
+
+  margin: 5px 18px;
+}
+
+
+/* ===================================================
+   LOGOUT
+=================================================== */
+
+.dropdown-item.logout {
+
+  color: #ef3340;
+
+}
+
+
+.dropdown-item.logout .dropdown-icon {
+
+  color: #ef3340;
+
+}
+
+
+.dropdown-item.logout:hover {
+
+  background: #fff5f5;
+
+}
+
+
+/* ===================================================
+   PROFILE ARROW OPEN STATE
+=================================================== */
+
+.profile-arrow {
+
+  transition: transform 0.2s ease;
+
+}
+
+
+.profile-arrow.open {
+
+  transform: rotate(180deg);
+
+}

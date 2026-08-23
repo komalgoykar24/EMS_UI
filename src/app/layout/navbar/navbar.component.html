@@ -46,23 +46,143 @@
       <span class="message-badge">2</span>
     </button>
 
-    <!-- Profile -->
-    <div class="profile">
+   <!-- Profile -->
+<div class="profile-wrapper">
 
-      <div class="profile-avatar">
+  <div
+    class="profile"
+    (click)="toggleProfileDropdown()">
+
+    <div class="profile-avatar">
+      KG
+    </div>
+
+    <div class="profile-info">
+      <span class="profile-name">Komal Goykar</span>
+      <span class="profile-role">Employee</span>
+    </div>
+
+    <span class="profile-arrow" [class.open]="isProfileOpen">
+      <i class="fa-solid fa-chevron-down"></i>
+    </span>
+
+  </div>
+
+
+  <!-- Profile Dropdown -->
+  <div
+    class="profile-dropdown"
+    *ngIf="isProfileOpen"
+    (click)="$event.stopPropagation()">
+
+    <!-- User Header -->
+    <div class="dropdown-user">
+
+      <div class="dropdown-avatar">
         KG
       </div>
 
-      <div class="profile-info">
-        <span class="profile-name">Komal Goykar</span>
-        <span class="profile-role">Employee</span>
+      <div class="dropdown-user-info">
+        <span class="dropdown-name">
+          Komal Goykar
+        </span>
+
+        <span class="dropdown-role">
+          Employee
+        </span>
+
+        <span class="dropdown-id">
+          EMP001
+        </span>
       </div>
 
-      <span class="profile-arrow">
-        <i class="fa-solid fa-chevron-down"></i>
-      </span>
+    </div>
+
+
+    <!-- Menu Items -->
+    <div class="dropdown-items">
+
+      <button
+        type="button"
+        class="dropdown-item">
+
+        <span class="dropdown-icon">
+          <i class="fa-regular fa-user"></i>
+        </span>
+
+        <span class="dropdown-label">
+          My Profile
+        </span>
+
+        <span class="dropdown-arrow">
+          <i class="fa-solid fa-chevron-right"></i>
+        </span>
+
+      </button>
+
+
+      <button
+        type="button"
+        class="dropdown-item">
+
+        <span class="dropdown-icon">
+          <i class="fa-solid fa-gear"></i>
+        </span>
+
+        <span class="dropdown-label">
+          Account Settings
+        </span>
+
+        <span class="dropdown-arrow">
+          <i class="fa-solid fa-chevron-right"></i>
+        </span>
+
+      </button>
+
+
+      <button
+        type="button"
+        class="dropdown-item">
+
+        <span class="dropdown-icon">
+          <i class="fa-solid fa-lock"></i>
+        </span>
+
+        <span class="dropdown-label">
+          Change Password
+        </span>
+
+        <span class="dropdown-arrow">
+          <i class="fa-solid fa-chevron-right"></i>
+        </span>
+
+      </button>
+
+
+      <!-- Divider -->
+      <div class="dropdown-divider"></div>
+
+
+      <!-- Logout -->
+      <button
+        type="button"
+        class="dropdown-item logout">
+
+        <span class="dropdown-icon">
+          <i class="fa-solid fa-arrow-right-from-bracket"></i>
+        </span>
+
+        <span class="dropdown-label">
+          Logout
+        </span>
+
+      </button>
 
     </div>
+
+  </div>
+
+</div>
 
   </div>
 
